@@ -7,8 +7,8 @@
 
 ## Repository Structure
 
-- `pintos-1-2/` : 1~2주차 과제 (Organization: jungleMister)
-- `pintos-3/`   : 3주차 과제 (Organization: jjangtos)
+- `pintos-1-2/` : 1~2주차 과제 (Organization: [jungleMister](https://github.com/JungleMister/Pintos-1st.git))
+- `pintos-3/`   : 3주차 과제 (Organization: [jjangtos](https://github.com/JJangtos/JJangtos.git))
 
 ---
 
